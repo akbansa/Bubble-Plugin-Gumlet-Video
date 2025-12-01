@@ -1,0 +1,57 @@
+{
+    "add_is_visible": true,
+    "can_fit_height": false,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 360,
+        "width": 640
+    },
+    "display": "Gumlet Video Embed",
+    "fields": {
+        "AAD": {
+            "caption": "Video Asset ID",
+            "default_val": "6846958e0f8d7a05185a31fa",
+            "editor": "DynamicValue",
+            "in_style": false,
+            "name": "video_asset_id",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Width",
+            "default_val": 640,
+            "editor": "StaticNumber",
+            "name": "width",
+            "optional": true,
+            "rank": 2
+        },
+        "AAF": {
+            "caption": "Height",
+            "default_val": 360,
+            "editor": "StaticNumber",
+            "is_list": false,
+            "name": "height",
+            "optional": true,
+            "rank": 3,
+            "value": "number"
+        },
+        "AAG": {
+            "caption": "Responsive?",
+            "default_val": true,
+            "editor": "Checkbox",
+            "is_list": false,
+            "name": "responsive",
+            "rank": 1,
+            "value": "boolean"
+        }
+    },
+    "has_reset_fn": false,
+    "icon": "ion-ios-videocam",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": false,
+        "MinWidth": true,
+        "resizable": true
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "categories": {
+        "0": "video",
+        "1": "media"
+    },
+    "data_tracked": true,
+    "data_tracked_description": "Only non-identifiable data is collected.",
+    "description": "Easily embed any Gumlet-hosted video into your Bubble app - choose fixed dimensions or fluid, responsive mode, enter your video ID, and you’re streaming in seconds.\n\nWe do support DRM videos with this plugin.",
+    "image": "//meta-q.cdn.bubble.io/f1754038147054x823791422813049200/gumlet-logo.png",
+    "license": "open_source",
+    "link": "https://docs.gumlet.com",
+    "name": "Gumlet Video"
+}
